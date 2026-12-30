@@ -1,6 +1,6 @@
 {
   "app_enabled": true,
-  "kill_switch": true,
+  "kill_switch": false,
   "kill_message": "Test",
   "min_version": "1.0.0",
   "update_url": "",
